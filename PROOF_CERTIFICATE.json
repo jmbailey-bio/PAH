@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "cert-b2d55da3e2f2",
+  "issued_at_utc": "2026-12-07T22:32:49Z",
+  "topic_id": "PAH",
+  "project": "frontier-raredisease-genomics",
+  "workspace": "2026-12-07-raredisease-pah",
+  "pdf_filename": "PAH_Translational_Pharmacology_Preprint.pdf",
+  "pdf_sha256": "2681657d36077083bb782559c4766d3ddd7677bc02e0cb7a73bfdc0883d4d058",
+  "pdf_bytes": 3129515,
+  "preproof_lint_passed": true,
+  "rigor_score": 100,
+  "rigor_grade": "A+",
+  "proof_board": {
+    "proof1_forensics": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "proof2_visual_pdf": "antigravity/gemini-4-neon:xhigh",
+    "proof3_reviewer2_pi": "antigravity/claude-sonnet-5-5:high",
+    "final_signoff": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "independent_families": [
+      "antigravity",
+      "claudeagent"
+    ]
+  },
+  "certified": true,
+  "lint_excerpt": "{\n  \"passed\": true,\n  \"workspace\": \"2026-12-07-raredisease-pah\",\n  \"critical_count\": 0,\n  \"warning_count\": 0,\n  \"checks_passed\": [\n    \"py_compile (8 scripts)\",\n    \"no_hardcoded_local_paths\",\n    \"no_leaked_secrets\",\n    \"gitignore_hygiene"
+}
