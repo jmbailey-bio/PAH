@@ -3,7 +3,7 @@
 Passed internal AI review (2026-12-07).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24956783.svg)](https://doi.org/10.5281/zenodo.24956783)
-[![Verified Reproducible](https://github.com/jmbailey-bio/PAH/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PAH/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/PAH/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PAH/actions/workflows/verify.yml)
 
 **Author:** Jacob M. Bailey (`Independent Researcher`, [ORCID 0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
 **Date:** 7 December 2026  
@@ -12,7 +12,7 @@ Passed internal AI review (2026-12-07).
 
 ## Overview
 
-This repository provides a reproducible, live-verified translational pharmacology and structural chemistry audit of human phenylalanine hydroxylase (*PAH*, UniProt P00439) in phenylketonuria (PKU), integrating:
+This repository provides a translational pharmacology and structural chemistry audit of human phenylalanine hydroxylase (*PAH*, UniProt P00439) in phenylketonuria (PKU), integrating:
 
 1. **Primary clinical and translational literature (`clinical_sources.py` → `pah_primary_literature.csv`):** 26 PubMed XML + Crossref online-date verified articles and 12 ClinicalTrials.gov v2 PKU trial records spanning sepiapterin (APHENITY / Extension / PTPS), sapropterin, pegvaliase (PRISM / US REMS anaphylaxis), JNT-517, SYNB1934/SYNB1618, AAV gene therapy, and LNP prime editing.
 2. **Open Targets 26.09 association scores & tractability, adaptive ClinVar, and 3-cohort human functional genomics (`geo_pah_genomics_audit.py`):**
